@@ -1,0 +1,2 @@
+work|false|HIGH|WORK
+jump|false|HIGH|PERSONAL
